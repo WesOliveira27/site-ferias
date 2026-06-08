@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Férias</title>
+    <style>
+      :root {
+        color-scheme: light;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #000;
+      }
+
+      .page {
+        width: 100%;
+        height: 100%;
+      }
+
+      .video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .top-message {
+        position: fixed;
+        top: clamp(12px, 3vh, 28px);
+        left: 50%;
+        transform: translateX(-50%);
+        margin: 0;
+        padding: 10px 16px;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        font-size: clamp(1.1rem, 2.2vw, 2rem);
+        font-weight: 700;
+        letter-spacing: 0.01em;
+        color: #ffffff;
+        background: rgba(0, 0, 0, 0.45);
+        border-radius: 10px;
+        text-align: center;
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+        z-index: 2;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 class="top-message">Ops, estou de Férias! Abra um chamado</h1>
+    <main class="page" aria-label="Vídeo em tela cheia">
+      <video
+        class="video"
+        autoplay
+        loop
+        muted
+        playsinline
+        preload="auto"
+      >
+        <source
+          src="assets/video/hailuo-2_3-fast_anime_essa_imagem_se_atente_aos_elementos_da_paisagem_da_cena_o_mar_e_as_nuvens-0.mp4"
+          type="video/mp4"
+        />
+        Seu navegador não suporta reprodução de vídeo em HTML5.
+      </video>
+    </main>
+  </body>
+</html>
